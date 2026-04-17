@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+
+.home, .chat {
+  margin-top: 50px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 250px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.box {
+  border: 1px solid black;
+  height: 250px;
+  overflow-y: scroll;
+  margin: 10px auto;
+  width: 300px;
+  padding: 10px;
+  text-align: left;
+}
